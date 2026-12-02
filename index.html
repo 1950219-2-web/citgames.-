@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citgames./</title>
+    <style>
+        .wel-text { font-size : 6vw; text-align: center; margin-top: 60px; color : rgb(27, 76, 107); white-space: nowrap; margin-bottom: 0; margin-left: -20px;}
+        @media (max-width: 5.5vw) {
+            .wel-text {font-size : 35px; text-align: center;}
+        }
+        .p1 {
+    font-size: 2vw;
+    color: rgb(27, 76, 107);
+    text-align: center;
+    margin-top: 3vw;      /* 👈 原本是 0，改成 3vw（覺得不夠寬鬆就改 4vw 或 5vw） */
+    white-space: nowrap;
+}
+.btn-box {text-align: center; margin-top: 4vw;}
+.btn-box2 {text-align: right;}
+.start-btn {font-size: 1.8vw;              
+    padding: 1vw 2.5vw;              
+    background-color: rgb(43, 72, 89); 
+    color: white;                     
+    border: rgb(27, 76, 107);                     
+    border-radius: 1vw;               
+    cursor: pointer;
+    margin-top: 3vw;}
+.start-btn2 {font-size: 1.8vw;              
+    padding: 1vw 2.5vw;              
+    background-color: rgb(43, 72, 89); 
+    color: white;                     
+    border: rgb(27, 76, 107);                     
+    border-radius: 1vw;               
+    cursor: pointer;
+    margin-top: 200vw;}
+.start-btn:hover {
+    background-color: rgb(126, 156, 175);
+}
+    </style>
+</head>
+<body style="background-color: rgb(227, 242, 245); margin: 0; padding: 1.5vw;">
+    <div class="wel-text"></div>
+    <style>
+        h1{color:rgb(64, 133, 176); print-color-adjust: exact;}
+    
+    </style>
+    <h1 style="font-size: 3vw;">Citgames./ HTML:5</h1>
+    <div style="background-color: white;min-height: 500px; padding: 30px;">
+            <h2 class="wel-text">
+                <span style="margin-top: 30px; margin-bottom: 30px; ">Do u want to play<cite><span style="color: rgb(66, 117, 161); font-size: 6vw"> Citgames./ </span></cite>today?
+            </h2>
+            <p class="p1">
+                Huh? Wel to <cite><span style="color: rgb(52, 112, 143)"></span> Citgames. </cite>By <cite><span style="color: rgb(66, 117, 161)">Cintemao.</span></cite>
+            </p>
+            <div class="btn-box"><button class="start-btn" onclick="Startatnow()">Start at Now</button></div>
+            <script>
+        function Startatnow() {
+            alert("Welcome to Citgames./")
+        }
+    </script>
+        <div class="btn-box2"><button class="start-btn2" onclick="Signinnow()">Sign in</button></div>
+        <script>
+            function Signinnow() {
+                
+            }
+        </script>
+    </div>
+</body>
+</html>
