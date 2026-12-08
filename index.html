@@ -28,9 +28,26 @@
 .start-btn:hover {
     background-color: rgb(126, 156, 175);
 }
+.signin-btn {
+  position: absolute;   /* 讓按鈕脫離原本的排版，自由定位 */
+  top: 25px;            /* 距離網頁最頂端 25px */
+  right: 30px;          /* 距離網頁最右邊 30px */
+  
+  /* 保持你原本深藍灰色的圓角按鈕風格 */
+  background-color: #243b4a;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.signin-btn:hover {
+  background-color: #457697;
+}
     </style>
 <link rel="icon" type="image/gif" href="IMG_1622.GIF">
-<body style="background-color: rgb(227, 242, 245); margin: 0; padding: 1.5vw;">
+<body    style="background-color: rgb(227, 242, 245); margin: 0; padding: 1.5vw;">
     <div class="wel-text"></div>
     <style>
         h1{color:rgb(64, 133, 176); print-color-adjust: exact;}
@@ -49,13 +66,11 @@
         function Startatnow() {
             alert("Welcome to Citgames./")
         }
-    </script>
-        <div class="btn-box"><button class="start-btn" onclick="Signinnow()">Sign in</button></div>
-        <script>
-            function Signinnow() {
-                
-            }
+        function Signin(){
+            alert("Sign in")
+        }
+        <button class="signin-btn">Sign in</button>
         </script>
-    </div>
+        
 </body>
 </html>
